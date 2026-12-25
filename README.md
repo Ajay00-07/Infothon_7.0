@@ -1,355 +1,155 @@
-# 🟢 Infothon 7.0 — Official Hackathon Website
+# Infothon 7.0
 
-<p align="center">
-  <img src="public/favicon.png" alt="Infothon 7.0 Logo" width="120" />
-</p>
+Official web application for **Infothon 7.0**, a 10-hour national-level hackathon organized by the Department of Information Science and Engineering (ISE) at Vidyavardhaka College of Engineering (VVCE), Mysuru.
 
-<h3 align="center">
-  Architecting an Autonomous Tomorrow
-</h3>
-
-<p align="center">
-  Official website of Infothon 7.0, a 10-hour national hackathon
-  organized by the Department of Information Science and Engineering
-  at Vidyavardhaka College of Engineering, Mysuru, Karnataka, India.
-</p>
-
-<p align="center">
-  <a href="https://infothon.co.in/">🌐 Live Website</a>
-  &nbsp;•&nbsp;
-  <a href="https://unstop.com/o/aMWPD3T?lb=oDUR4wu8&utm_medium=Share&utm_source=infotise5672&utm_campaign=Online_coding_challenge">📝 Registration</a>
-</p>
+![React](https://img.shields.io/badge/React-18.3-61DAFB?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-5.4-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?logo=tailwindcss&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-12-0055FF?logo=framer&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-3.2-6E9F18?logo=vitest&logoColor=white)
 
 ---
 
-## 📌 About the Project
+## Key Features
 
-**Infothon 7.0** is the official web platform for a 10-hour national-level
-hackathon organized by the Department of Information Science and Engineering
-(ISE) at Vidyavardhaka College of Engineering (VVCE), Mysuru.
-
-The website serves as a central platform for participants, students,
-sponsors, and visitors to explore hackathon information, discover problem
-statements, follow event updates, learn about the organizing team, and
-access registration resources.
-
-The website is designed with a modern, futuristic interface that combines
-dark visuals, neon-green accents, subtle glassmorphism, and interactive
-animations.
-
-### 🎯 Objectives
-
-- Provide a centralized source of official hackathon information.
-- Present hackathon themes and problem statements.
-- Communicate important deadlines and event announcements.
-- Showcase sponsors, contributors, and the organizing team.
-- Provide convenient access to registration and participant resources.
-- Deliver a responsive and engaging experience across devices.
+- **Landing Page (`/`):** 3D scroll-animated hero cube (`HeroScene`), event overview (10-hour duration, ₹40,000 prize pool), milestone timeline, event flow breakdown, Infothon 1.0–7.0 journey timeline, VVCE/ISE profiles, and sponsors showcase.
+- **Problem Statements (`/problems`):** Searchable and filterable catalog of problem statements across two tracks (**Agentic AI** and **SDG**), with modal detail views and a downloadable PPT reference template.
+- **Shortlisted Teams (`/shortlisted-teams`, `/results`):** Track-based directory (`/shortlisted-teams/agentic-ai` and `/shortlisted-teams/sdg`) with real-time search filtering backed by `src/data/shortlistedTeams.ts`.
+- **Registration Status (`/register`, `/registration-closed`):** Displays the official registration-closed notice and participant updates.
+- **About & Contributors (`/about`, `/contributors`):** Event legacy, organizing committee details, past edition photo gallery, and coordinator credits from Infothon 1.0 through 6.0.
+- **Sponsors & Contact (`/sponsors`, `/contact`):** Sponsorship tiers and inquiry UI, coordinator contact details, social links, and an embedded Google Map for VVCE, Mysuru.
+- **Performance & SEO:** Route-level code splitting with `React.lazy`, `framer-motion` page transitions (respecting `prefers-reduced-motion`), Open Graph/Twitter meta tags, JSON-LD structured data, `robots.txt`, and `sitemap.xml`.
 
 ---
 
-## ✨ Features
+## Tech Stack
 
-- **Modern Landing Page** — Futuristic visual design with interactive elements.
-- **Event Timeline** — Important dates, deadlines, and event updates.
-- **Problem Statements** — Dedicated section for hackathon challenges.
-- **Registration Integration** — Direct access to the official Unstop registration page.
-- **Results Section** — Space for shortlist and result announcements.
-- **About Section** — Information about the hackathon, institution, and organizers.
-- **Sponsors Section** — Sponsor logos and acknowledgements.
-- **Contributors Section** — Recognition of contributors from previous editions.
-- **Contact Section** — Relevant event contact information.
-- **Event Flow** — Information about the event schedule and participant guidance.
-- **Responsive Design** — Optimized layouts for desktop, tablet, and mobile.
-- **SEO Metadata** — Page titles, descriptions, canonical URL, and social sharing metadata.
-- **Favicon Branding** — Custom Infothon 7.0 branding.
-- **Deployment Ready** — Configured for deployment on Vercel.
+- **Languages:** TypeScript 5.8, JavaScript (ES6+), CSS
+- **Frameworks & Libraries:** React 18, React Router DOM v6, TanStack React Query v5, Framer Motion 12, React Hook Form, Zod
+- **UI & Styling:** Tailwind CSS 3.4, shadcn/ui, Radix UI primitives, Lucide React, Recharts, Embla Carousel, Sonner
+- **Build & Tooling:** Vite 5 (`@vitejs/plugin-react-swc`), ESLint 9, Vitest 3, Testing Library, PostCSS, Autoprefixer
+- **Deployment:** Vercel (`vercel.json` SPA rewrites) and GitHub Pages (`gh-pages`)
 
 ---
 
-## 🛠️ Tech Stack
-
-| Technology | Purpose |
-|---|---|
-| React 18 | Component-based user interface |
-| TypeScript | Type safety and maintainable code |
-| Vite | Development server and build tooling |
-| Tailwind CSS | Utility-first styling |
-| shadcn/ui | Reusable UI components |
-| Radix UI | Accessible interface primitives |
-| Framer Motion | UI animations and transitions |
-| React Router | Client-side navigation |
-| Lucide React | Icons |
-| TanStack React Query | Asynchronous data management |
-| React Hook Form | Form handling |
-| Zod | Schema validation |
-| Vercel | Website hosting and deployment |
-| Git and GitHub | Version control and collaboration |
-
----
-
-## 📂 Project Structure
-
-The project follows a typical React and Vite structure.
+## Project Structure
 
 ```text
 Infothon_7.0/
-├── public/
-│   ├── favicon.png
-│   ├── images/
-│   └── ...                 # Static assets
+├── public/                     # Static assets served at root
+│   ├── gallery/                # Past edition gallery photos (g1.jpg–g18.jpg)
+│   ├── templates/              # Official PPT reference template (.pptx)
+│   ├── favicon.png             # Site favicon
+│   ├── logo.png                # Infothon 7.0 hero logo
+│   ├── robots.txt              # Search engine crawler rules
+│   └── sitemap.xml             # Sitemap for infothon.co.in
 ├── src/
-│   ├── components/         # Reusable UI components
-│   ├── pages/              # Website pages
-│   ├── hooks/              # Custom React hooks
-│   ├── lib/                # Utilities and shared logic
-│   ├── assets/             # Project assets
-│   ├── App.tsx             # Application component
-│   ├── main.tsx            # Application entry point
-│   └── index.css           # Global styles
-├── index.html              # HTML entry point and SEO metadata
-├── package.json            # Dependencies and scripts
-├── vite.config.ts          # Vite configuration
-├── tailwind.config.ts      # Tailwind CSS configuration
-├── tsconfig.json           # TypeScript configuration
-├── vercel.json             # Vercel deployment configuration
-└── README.md
+│   ├── components/             # Layout, 3D hero, cards, and section components
+│   │   ├── ui/                 # shadcn/ui + Radix UI primitives
+│   │   ├── EventFlowSection.tsx
+│   │   ├── HeroScene.tsx
+│   │   ├── Navbar.tsx
+│   │   └── ShortlistedTeamCard.tsx
+│   ├── data/
+│   │   └── shortlistedTeams.ts # Shortlisted teams dataset (Agentic AI & SDG)
+│   ├── hooks/                  # Custom hooks (use-mobile, use-toast)
+│   ├── lib/                    # Shared utilities (cn class helper)
+│   ├── pages/                  # Route-level page components
+│   ├── test/                   # Vitest setup and test files
+│   ├── App.tsx                 # Router, providers, and animated route transitions
+│   ├── index.css               # Tailwind layers, theme variables, glassmorphism styles
+│   └── main.tsx                # Application entry point
+├── index.html                  # HTML shell, SEO meta tags, and JSON-LD schema
+├── package.json                # Dependencies and npm scripts
+├── tailwind.config.ts          # Tailwind theme and font/animation extensions
+├── tsconfig.json               # TypeScript project references and @/* path alias
+├── vercel.json                 # Vercel rewrite rules for client-side routing
+├── vite.config.ts              # Vite dev server (port 8080) and build config
+└── vitest.config.ts            # Vitest jsdom test configuration
 ```
-
-> **Note:** The structure above is illustrative. Actual folders and files may
-> differ depending on the current project implementation.
 
 ---
 
-## 🚀 Getting Started
+## Prerequisites
 
-Follow these instructions to run the project locally.
+- **Node.js** (LTS recommended; compatible with Vite 5 and TypeScript 5.8)
+- **npm** (bundled with Node.js) or **Bun** (`bun.lock` / `bun.lockb` are present)
+- **Git**
 
-### Prerequisites
+---
 
-Install the following tools:
+## Installation & Setup
 
-- [Node.js](https://nodejs.org/) — Use a version compatible with the project dependencies.
-- npm — Included with Node.js.
-- Git — To clone the repository.
-
-### 1. Clone the Repository
+1. Clone the repository:
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-```
-
-Navigate into the project directory:
-
-```bash
+git clone https://github.com/Ajay00-07/Infothon_7.0.git
 cd Infothon_7.0
 ```
 
-### 2. Install Dependencies
+2. Install dependencies:
 
 ```bash
 npm install
 ```
 
-### 3. Start the Development Server
+3. Start the local development server:
 
 ```bash
 npm run dev
 ```
 
-Vite will display a local development URL in your terminal, usually:
-
-```text
-http://localhost:5173/
-```
-
-Open that URL in your browser.
-
-### 4. Build for Production
-
-```bash
-npm run build
-```
-
-The optimized production build will be generated in the `dist/` directory.
-
-### 5. Preview the Production Build
-
-```bash
-npm run preview
-```
+No environment variables or `.env` files are required; all data and assets are bundled client-side.
 
 ---
 
-## 📜 Available Scripts
+## Usage / Running Locally
+
+### Available Scripts
 
 | Command | Description |
-|---|---|
-| `npm install` | Install project dependencies |
-| `npm run dev` | Start the development server |
-| `npm run build` | Build the production website |
-| `npm run preview` | Preview the production build |
-| `npm run test` | Run tests, if configured |
-| `npm run lint` | Run lint checks, if configured |
+| :--- | :--- |
+| `npm run dev` | Start the Vite dev server on `http://localhost:8080` |
+| `npm run build` | Build the production bundle into `dist/` |
+| `npm run build:dev` | Build the bundle in development mode |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run ESLint across the repository |
+| `npm run test` | Run the Vitest test suite once |
+| `npm run test:watch` | Run Vitest in watch mode |
+| `npm run deploy` | Publish `dist/` to GitHub Pages via `gh-pages` |
 
-> Available scripts depend on the current `package.json`. Verify the scripts
-> before running commands that may not be configured.
+### Application Routes
 
----
+| Route | Page Component | Description |
+| :--- | :--- | :--- |
+| `/` | `Index` | Main hackathon landing page |
+| `/problems` | `Problems` | Problem statements (Agentic AI & SDG) and PPT template |
+| `/shortlisted-teams` | `ShortlistedTeams` | Shortlisted teams directory |
+| `/shortlisted-teams/agentic-ai` | `ShortlistedTeams` | Agentic AI track shortlist |
+| `/shortlisted-teams/sdg` | `ShortlistedTeams` | SDG track shortlist |
+| `/results` | `ShortlistedTeams` | Alias for shortlisted teams |
+| `/register`, `/registration-closed` | `Register` | Registration closed notice |
+| `/about` | `About` | Event legacy, organizing team, and gallery |
+| `/contributors` | `Contributors` | Past edition contributors (1.0–6.0) |
+| `/sponsors` | `Sponsors` | Sponsorship tiers and inquiry form |
+| `/contact` | `Contact` | Coordinator contacts, social links, and campus map |
+| `*` | `NotFound` | 404 fallback page |
 
-## 🌐 Website Pages
+### Deployment
 
-The website includes the following primary routes:
-
-| Route | Purpose |
-|---|---|
-| `/` | Homepage and event overview |
-| `/problems` | Hackathon problem statements |
-| `/results` | Shortlist and result announcements |
-| `/about` | Information about the hackathon and institution |
-| `/sponsors` | Sponsor information and acknowledgements |
-| `/contact` | Contact information |
-| `/register` | Registration information and external registration access |
-
-The exact routes and content should match the current application implementation.
-
----
-
-## 🎨 Design Philosophy
-
-The Infothon 7.0 website uses a futuristic visual identity designed around
-technology, innovation, and autonomous systems.
-
-### Design Elements
-
-- Dark backgrounds for a focused, modern interface.
-- Neon-green accents to reinforce the Infothon 7.0 identity.
-- Subtle glassmorphism and translucent surfaces.
-- Smooth transitions and carefully controlled animations.
-- Clear typography and visual hierarchy.
-- Responsive layouts for different screen sizes.
-- Consistent branding across pages and navigation elements.
-
-The goal is to create an engaging interface without compromising readability,
-accessibility, or usability.
+`vercel.json` rewrites all incoming paths (`/(.*)`) to `/index.html` so direct navigation to nested React Router routes works on Vercel. To deploy with Vercel, connect the repository using the default Vite build command (`npm run build`) and output directory (`dist`).
 
 ---
 
-## 🔍 SEO and Search Visibility
+## Troubleshooting
 
-The website includes search-engine optimization elements intended to improve
-discovery and presentation in search results.
-
-These include:
-
-- Descriptive page titles and meta descriptions.
-- Canonical URL configuration.
-- Open Graph metadata for social sharing.
-- Twitter card metadata.
-- Custom favicon branding.
-- Sitemap integration.
-- Search engine indexing through Google Search Console.
-
-**Official website:** https://infothon.co.in/
-
-Search engines may take time to refresh indexed content, site names, and favicons
-after website updates.
+- **Port `8080` already in use:** `vite.config.ts` binds the dev server to port `8080` (`host: "::"`). Stop the conflicting process or override the port with `npx vite --port 3000`.
+- **404 on nested routes when self-hosting:** Ensure your static host rewrites unknown paths to `index.html` (already handled for Vercel via `vercel.json`).
 
 ---
 
-## ☁️ Deployment
+## License & Author
 
-The project is configured for deployment on **Vercel**.
-
-### Deployment Workflow
-
-1. Push the approved project changes to the GitHub repository.
-2. Import or connect the repository to Vercel.
-3. Configure the project using the existing Vite settings.
-4. Set the appropriate root directory.
-5. Confirm the build command is `npm run build`.
-6. Confirm the output directory is `dist`.
-7. Deploy the project.
-8. Verify the deployed website and custom domain.
-
-### Custom Domain
-
-The production website is available at:
-
-**https://infothon.co.in/**
-
-DNS records and domain verification should remain consistent with the
-existing Vercel and domain-provider configuration.
-
-### Single-Page Application Routing
-
-If the application uses client-side routing, verify that the existing
-`vercel.json` configuration supports direct navigation to nested routes.
-
----
-
-## 🧪 Testing and Quality Checks
-
-Before deploying changes, verify the following:
-
-- [ ] The production build completes successfully.
-- [ ] All major pages load correctly.
-- [ ] Navigation and internal links work.
-- [ ] Registration links open the intended destination.
-- [ ] Images and sponsor logos load correctly.
-- [ ] The website is responsive on mobile and desktop.
-- [ ] Animations work without causing layout shifts.
-- [ ] The favicon displays the correct Infothon 7.0 logo.
-- [ ] SEO metadata identifies the current edition correctly.
-- [ ] Direct navigation to nested routes works.
-- [ ] No unintended changes have been introduced.
-
----
-
-## 🤝 Contributing
-
-Contributions and improvements are welcome from collaborators working on
-the Infothon 7.0 website.
-
-Suggested workflow:
-
-1. Create a branch for your changes.
-2. Implement the feature or fix.
-3. Test the affected pages.
-4. Run the production build.
-5. Review the changes.
-6. Submit a pull request for review.
-
-Please preserve the existing design system, event information, and established
-website functionality when making changes.
-
----
-
-## 🏛️ Organizers
-
-**Department of Information Science and Engineering (ISE)**  
-**Vidyavardhaka College of Engineering (VVCE)**  
-Mysuru, Karnataka, India.
-
-Infothon 7.0 brings together students, developers, and innovators to explore
-technical challenges and build creative solutions.
-
----
-
-## 📄 License
-
-This repository is associated with the official Infothon 7.0 website.
-
-No specific open-source license is declared here. Contact the project
-maintainers for permission before redistributing or reusing project assets
-and branding.
-
----
-
-<p align="center">
-  <strong>Infothon 7.0</strong>
-  <br />
-  Architecting an Autonomous Tomorrow
-  <br /><br />
-  Built for innovation. Designed for the future.
-</p>
+- **Organizer:** Department of Information Science and Engineering, Vidyavardhaka College of Engineering (VVCE), Mysuru (`infothon@vvce.ac.in`).
+- **License:** Marked `"private": true` in `package.json`; no `LICENSE` file is currently included in this repository.
